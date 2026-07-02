@@ -1,0 +1,17 @@
+Date,Brent_USD,WTI_USD,Brent_Change_Pct,WTI_Change_Pct,Phase,Strait_Hormuz
+16-02-2026,74.2,70.1,0,0,Pre-Conflict,Open
+17-02-2026,74.5,70.4,0.4,0.43,Pre-Conflict,Open
+18-02-2026,75.1,71,0.81,0.85,Pre-Conflict,Open
+19-02-2026,75.8,71.6,0.93,0.85,Pre-Conflict,Open
+20-02-2026,76,71.8,0.26,0.28,Pre-Conflict,Open
+23-02-2026,76.3,72.1,0.39,0.42,Pre-Conflict,Open
+24-02-2026,77.1,73,1.05,1.25,Pre-Conflict,Open
+25-02-2026,78.5,74.3,1.82,1.78,Pre-Conflict,Open
+26-02-2026,80.2,76,2.17,2.29,Pre-Conflict,Open
+27-02-2026,82,78,2.24,2.63,Pre-Conflict,Open
+02-03-2026,85.3,81.2,4.02,4.1,Active Conflict,Closed/Restricted
+03-03-2026,88.6,84.5,3.87,4.06,Active Conflict,Closed/Restricted
+04-03-2026,92.7,88.6,4.63,4.85,Active Conflict,Closed/Restricted
+05-03-2026,95,90.9,2.48,2.6,Active Conflict,Closed/Restricted
+06-03-2026,97.8,93.8,2.95,3.19,Active Conflict,Closed/Restricted
+09-03-2026,104.25,102.88,6.6,9.68,Active Conflict,Closed/Restricted
